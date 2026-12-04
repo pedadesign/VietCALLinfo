@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hội thảo quốc tế VietCALL lần thứ 2: Định hình năng lực AI cho giáo viên và người học ngoại ngữ | VietCALL</title>
+  <meta name="description" content="Nhìn lại Hội thảo quốc tế VietCALL lần thứ 2 (27–28/11/2026) tại Trường Đại học Ngoại ngữ, Đại học Huế – sự kiện quy tụ 86 bài trình bày về năng lực AI cho giáo viên và người học ngôn ngữ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .post-layout {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .post-layout { grid-template-columns: 1fr; }
+    }
+    .post-body {
+      background: #fff;
+      border-radius: var(--radius-2xl);
+      padding: 2.5rem;
+    }
+    .post-body img {
+      max-width: 100%;
+      border-radius: var(--radius-xl);
+      margin: 1.5rem 0;
+    }
+    .post-body h2, .post-body h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+    .post-body p {
+      line-height: 1.8;
+      color: var(--stone-700);
+      margin-bottom: 1rem;
+    }
+    .post-body ul, .post-body ol {
+      padding-left: 1.5rem;
+      color: var(--stone-700);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+    .post-body a:not(.btn) {
+      color: var(--secondary);
+      text-decoration: underline;
+    }
+    .post-body blockquote {
+      border-left: 4px solid var(--secondary);
+      padding-left: 1.25rem;
+      color: var(--stone-600);
+      font-style: italic;
+      margin: 1.5rem 0;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+      font-size: 0.875rem;
+      color: var(--stone-500);
+    }
+    .post-meta .badge { font-size: 0.75rem; }
+    .post-sidebar {
+      position: sticky;
+      top: 100px;
+    }
+    .sidebar-card {
+      background: var(--stone-50);
+      border-radius: var(--radius-2xl);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .sidebar-card h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      margin-bottom: 2rem;
+      text-decoration: none;
+    }
+    .back-link:hover { color: var(--secondary); }
+  </style>
+</head>
+<body>
+
+<nav class="navbar" role="navigation">
+  <div class="navbar__inner">
+    <a href="../index.html" class="navbar__brand">
+      <img src="../assets/brand/VietC@LL-Logo-Transparent.png" alt="VietCALL" class="navbar__logo-img">
+    </a>
+    <ul class="navbar__links">
+      <li><a href="../about.html" class="navbar__link" data-i18n="nav.about">Giới thiệu</a></li>
+      <li><a href="../conferences.html" class="navbar__link" data-i18n="nav.events">Sự kiện</a></li>
+      <li><a href="../blog.html" class="navbar__link navbar__link--active" data-i18n="nav.blog">Bài viết</a></li>
+      <li><a href="../resources.html" class="navbar__link" data-i18n="nav.resources">Tài nguyên</a></li>
+      <li><a href="../membership.html" class="navbar__link" data-i18n="nav.membership">Thành viên</a></li>
+      <li><a href="../contact.html" class="navbar__link" data-i18n="nav.contact">Liên lạc</a></li>
+    </ul>
+    <div class="navbar__right">
+      <div class="lang-switcher">
+        <button class="lang-switcher__btn" aria-label="Chọn ngôn ngữ">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span class="lang-switcher__current">🇻🇳 VI</span>
+        </button>
+        <div class="lang-switcher__dropdown">
+          <button class="lang-switcher__option active" data-lang-code="vi">🇻🇳 Tiếng Việt</button>
+          <button class="lang-switcher__option" data-lang-code="en">🇺🇸 English</button>
+        </div>
+      </div>
+      <a href="../membership.html" class="btn btn--primary btn--sm" data-i18n="nav.join">Tham gia ngay</a>
+    </div>
+    <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="navbar__mobile" id="mobileMenu">
+  <a href="../about.html" data-i18n="nav.about">Giới thiệu</a>
+  <a href="../conferences.html" data-i18n="nav.events">Sự kiện</a>
+  <a href="../blog.html" data-i18n="nav.blog">Bài viết</a>
+  <a href="../resources.html" data-i18n="nav.resources">Tài nguyên</a>
+  <a href="../membership.html" data-i18n="nav.membership">Thành viên</a>
+  <a href="../contact.html" data-i18n="nav.contact">Liên lạc</a>
+  <div class="mobile-cta"><a href="../membership.html" class="btn btn--primary" style="width:100%;justify-content:center;" data-i18n="nav.join">Tham gia ngay</a></div>
+  <div class="mobile-lang">
+    <button class="lang-switcher__option active" data-lang-code="vi">🇻🇳 VI</button>
+    <button class="lang-switcher__option" data-lang-code="en">🇺🇸 EN</button>
+  </div>
+</div>
+
+<main class="page-top">
+
+<header class="page-hero animate-in">
+  <div class="container">
+    <span class="badge">Hội thảo</span>
+    <h1 class="display-lg" style="max-width:860px;">Hội thảo quốc tế VietCALL lần thứ 2: Định hình năng lực AI cho giáo viên và người học ngoại ngữ</h1>
+    <div class="post-meta">
+      <span>📅 27–28 tháng 11, 2026</span>
+      <span>✍️ Ban Tổ chức VietCALL 2026</span>
+      <span class="badge" style="background:rgba(50,62,105,0.1);color:var(--primary);">Hybrid · Huế</span>
+    </div>
+  </div>
+</header>
+
+<section class="section bg-stone animate-in">
+  <div class="container">
+    <a href="../conferences.html" class="back-link">← Quay lại Sự kiện</a>
+    <div class="post-layout">
+      <article class="post-body">
+
+        <img src="../assets/events/vietcall-2026/recap-photo-1.png"
+             alt="Lễ khai mạc Hội thảo quốc tế VietCALL lần thứ 2"
+             style="width:100%;border-radius:0.75rem;margin-bottom:2rem;">
+
+        <p><strong>Trong hai ngày 27–28/11/2026, Trường Đại học Ngoại ngữ, Đại học Huế phối hợp với Phân hội nghiên cứu ứng dụng CNTT trong dạy-học ngôn ngữ (VietCALL) tổ chức thành công Hội thảo quốc tế VietCALL lần thứ 2 với chủ đề <em>"Năng lực AI cho giáo viên và người học: Đạo đức, chủ thể và đánh giá"</em>, thu hút đông đảo chuyên gia, giảng viên trong và ngoài nước.</strong></p>
+
+        <p>Phát biểu khai mạc, PGS.TS. Nguyễn Văn Huy – Phó Hiệu trưởng Trường Đại học Ngoại ngữ, Đại học Huế nhấn mạnh AI đang mở ra cơ hội lớn để cá nhân hóa lộ trình học tập, hỗ trợ người học luyện giao tiếp, viết, dịch thuật và giúp giảng viên tối ưu hóa việc thiết kế bài giảng, học liệu. Tuy nhiên, công nghệ này cũng kéo theo nhiều thách thức về tính công bằng, bản quyền, bảo mật dữ liệu và độ tin cậy trong kiểm tra, đánh giá.</p>
+
+        <p>Để ứng dụng AI hiệu quả, hội thảo tập trung giải quyết ba trụ cột chính: <strong>đạo đức, tính chủ thể và đánh giá</strong>. TS. Bảo Khâm – Chủ tịch VietCALL khẳng định, năng lực AI không chỉ là thao tác thành thạo công cụ mà cốt lõi là khả năng phân tích, đánh giá độc lập sản phẩm do AI tạo ra và nhận thức rõ giới hạn của công nghệ.</p>
+
+        <img src="../assets/events/vietcall-2026/recap-photo-2.png"
+             alt="Phiên toàn thể Hội thảo quốc tế VietCALL lần thứ 2"
+             style="width:100%;border-radius:0.75rem;margin-bottom:2rem;">
+
+        <h2>Định hướng trọng tâm</h2>
+        <p>Tại sự kiện, các chuyên gia thống nhất một số định hướng trọng tâm:</p>
+        <ul>
+          <li><strong>Phát huy tính chủ thể:</strong> Giáo viên và người học cần giữ vững tư duy phản biện, phân định rõ ranh giới giữa việc dùng AI hỗ trợ học tập với lạm dụng công nghệ để làm thay nhiệm vụ.</li>
+          <li><strong>Đảm bảo liêm chính học thuật:</strong> Các cơ sở giáo dục cần sớm ban hành quy định về phạm vi ứng dụng AI, yêu cầu người học minh bạch mức độ hỗ trợ của công nghệ trong các sản phẩm học thuật.</li>
+          <li><strong>Chuẩn hóa chương trình đào tạo:</strong> Xây dựng khung năng lực AI và tích hợp vào chuẩn đầu ra chính thức của nhà trường.</li>
+        </ul>
+
+        <p>Hội thảo là diễn đàn thiết thực giúp đội ngũ giảng viên và người học cập nhật xu hướng công nghệ giáo dục, hướng tới việc làm chủ AI một cách chủ động và có trách nhiệm.</p>
+
+        <div style="margin-top:2.5rem;padding:1.25rem 1.5rem;background:var(--stone-50);border-radius:var(--radius-xl);font-size:0.875rem;color:var(--stone-500);">
+          <strong style="color:var(--stone-700);">Tham khảo:</strong>
+          <ul style="margin:0.5rem 0 0;padding-left:1.25rem;">
+            <li><a href="https://giaoducthoidai.vn/dinh-huong-nang-luc-ai-trong-giao-duc-ngon-ngu-post800995.html" target="_blank" rel="noopener">giaoducthoidai.vn – Định hướng năng lực AI trong giáo dục ngôn ngữ</a></li>
+            <li><a href="https://huengaynay.vn/giao-duc/tin-tuc-giao-duc/phat-trien-nang-luc-ai-trong-day-va-hoc-ngoai-ngu-172277.html" target="_blank" rel="noopener">huengaynay.vn – Phát triển năng lực AI trong dạy và học ngoại ngữ</a></li>
+          </ul>
+        </div>
+
+        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="../vietcall-2026.html" class="btn btn--outline btn--sm">← Trang Hội thảo VietCALL 2026</a>
+          <a href="../blog.html" class="btn btn--outline btn--sm">← Tất cả bài viết</a>
+        </div>
+
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="post-sidebar">
+        <div class="sidebar-card">
+          <h4>Thông tin sự kiện</h4>
+          <p style="font-size:0.875rem;color:var(--stone-600);line-height:1.7;margin:0;">
+            <strong>Ngày:</strong> 27–28/11/2026<br>
+            <strong>Địa điểm:</strong> Trường ĐH Ngoại ngữ, ĐH Huế<br>
+            <strong>Hình thức:</strong> Hybrid (Trực tiếp &amp; Trực tuyến)<br>
+            <strong>Bài trình bày:</strong> 86 bài<br>
+            <strong>Phòng song song:</strong> 12 phòng<br>
+            <strong>Báo cáo chính:</strong> 3 keynotes
+          </p>
+        </div>
+        <div class="sidebar-card">
+          <h4>Chủ đề hội thảo</h4>
+          <p style="font-size:0.875rem;color:var(--stone-600);line-height:1.7;margin:0;">
+            <em>Năng lực AI cho giáo viên và người học: Đạo đức, chủ thể và đánh giá</em>
+          </p>
+        </div>
+        <div class="sidebar-card">
+          <h4>Xem thêm</h4>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;">
+            <a href="../vietcall-2026.html#schedule" class="btn btn--outline btn--sm" style="text-align:center;">Lịch trình chi tiết</a>
+            <a href="https://convention.vietcall.org.vn/event/1/" target="_blank" rel="noopener" class="btn btn--outline btn--sm" style="text-align:center;">Trang hội thảo gốc ↗</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <img src="../assets/brand/VietC@LL-logo-white.png" alt="VietCALL" style="height:2rem;width:auto;display:block;">
+        <p class="footer__tagline" data-i18n="footer.tagline">Thúc đẩy Học ngôn ngữ có hỗ trợ Máy tính tại Việt Nam</p>
+        <div class="footer__social-links">
+          <a href="https://www.facebook.com/vietnamcall" class="footer__social-link" target="_blank" rel="noopener" title="Facebook Page">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/groups/vcall" class="footer__social-link" target="_blank" rel="noopener" title="Facebook Group">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </a>
+          <a href="https://zalo.me/g/homczv708" class="footer__social-link" target="_blank" rel="noopener" title="Zalo Group">
+            <svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="currentColor" opacity="0"/><text x="12" y="16.5" text-anchor="middle" font-size="11" font-weight="700" font-family="Arial,sans-serif" fill="currentColor">Zalo</text><rect x="1" y="1" width="22" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@VietCALLOfficialChannel" class="footer__social-link" target="_blank" rel="noopener" title="YouTube Channel">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title" data-i18n="footer.links">Liên kết nhanh</p>
+        <nav class="footer__nav-links">
+          <a href="../about.html" class="footer__nav-link" data-i18n="nav.about">Giới thiệu</a>
+          <a href="../conferences.html" class="footer__nav-link" data-i18n="nav.events">Sự kiện</a>
+          <a href="../blog.html" class="footer__nav-link" data-i18n="nav.blog">Tin tức</a>
+          <a href="../resources.html" class="footer__nav-link" data-i18n="nav.resources">Tài liệu</a>
+          <a href="../membership.html" class="footer__nav-link" data-i18n="nav.membership">Thành viên</a>
+          <a href="../contact.html" class="footer__nav-link" data-i18n="nav.contact">Liên lạc</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer__col-title" data-i18n="footer.newsletter">Bản tin</p>
+        <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin-bottom:1rem;" data-i18n="footer.newsletter_desc">Cập nhật nghiên cứu và sự kiện mới nhất.</p>
+        <form class="footer-newsletter-form" action="https://formspree.io/f/mkopodrj" method="POST" style="display:flex;gap:0.5rem;">
+          <input type="hidden" name="_subject" value="New VietCALL Newsletter Subscription">
+          <input type="email" name="email" placeholder="Email" required style="flex:1;padding:0.625rem 0.875rem;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.08);color:#fff;font-size:0.875rem;font-family:inherit;">
+          <button type="submit" class="btn btn--secondary btn--sm">→</button>
+        </form>
+        <p class="footer-newsletter-msg" style="display:none;font-size:0.8rem;color:rgba(255,255,255,0.8);margin-top:0.5rem;">✓ Đăng ký thành công!</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright" data-i18n="footer.copyright">© 2026 VietCALL. Bảo lưu mọi quyền.</p>
+      <div class="footer__bottom-links">
+        <a href="../privacy.html" class="footer__bottom-link" data-i18n="footer.privacy">Chính sách bảo mật</a>
+        <a href="../contact.html" class="footer__bottom-link" data-i18n="footer.contact">Liên lạc hỗ trợ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
